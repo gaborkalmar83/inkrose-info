@@ -1,0 +1,32 @@
+@font-face{font-family:Besley;src:url(fonts/besley_bold.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:Besley;src:url(fonts/besley_regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Franklin;src:url(fonts/franklin_regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Franklin;src:url(fonts/franklin_semibold.ttf);font-weight:600;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f1e7;color:#14201b;font:400 1.125rem/1.6 Franklin,sans-serif}
+main{max-width:66rem;margin:0 auto;padding:1.25rem}
+h1,h2{font-family:Besley,serif;font-weight:700;line-height:1.15;color:#12402f;text-wrap:balance}
+h1{font-size:clamp(2.1rem,6vw,3.6rem);margin:0 0 1rem}
+h2{font-size:clamp(1.5rem,3.4vw,2.1rem);margin:0 0 .7rem}
+p,ul{max-width:36rem;margin:0 0 1rem}
+a{color:#12402f}
+a:focus-visible{outline:3px solid #d13a22;outline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+.deed{display:grid;grid-template-columns:1.25fr 1fr;gap:3rem;align-items:center;background:#12402f;color:#f3f1e7;padding:3rem 3rem 0;outline:1px solid #f3f1e7;outline-offset:-10px;border:6px double #dcead2}
+.deed h1{color:#fbfaf2}
+.deed img{width:100%;max-width:20rem;justify-self:center;aspect-ratio:3/4.4;object-fit:cover;object-position:top;border:5px solid #fbfaf2;border-bottom:0}
+.row{display:grid;grid-template-columns:18rem 1fr;gap:4rem;align-items:center;padding:4rem 2rem;border-bottom:4px double #12402f}
+.row img{border:1px solid #12402f;padding:5px;background:#fbfaf2}
+.flip{grid-template-columns:1fr 18rem}
+.flip img{order:2}
+table{border-collapse:collapse;margin:0 0 1rem;width:100%;max-width:34rem}
+th,td{text-align:left;padding:.6rem .8rem .6rem 0;border-bottom:1px solid #b9c2b4;font-weight:400}
+th{font-weight:600}
+.fine{padding:3rem 2rem;display:flow-root}
+.fine img{float:right;width:min(26rem,50%);margin:0 0 1rem 2rem;mix-blend-mode:multiply}
+.plain main{max-width:42rem;padding-top:3rem}
+.plain h1{font-size:2.4rem}
+.plain h2{font-size:1.4rem;margin-top:2rem}
+footer{border-top:1px solid #12402f;margin-top:2rem;padding:1.5rem 0;font-size:1rem}
+footer a{margin-right:1.4rem;display:inline-block;padding:.4rem 0}
+@media(max-width:44rem){.deed{grid-template-columns:1fr;padding:2rem 1.5rem 0;gap:1.5rem}.deed img{max-width:15rem}.row,.flip{grid-template-columns:1fr;gap:1.5rem;padding:2.5rem .25rem}.row img{order:-1;max-width:15rem}.fine{padding:2rem .25rem}.fine img{float:none;width:100%;margin:0 0 1rem}}
